@@ -1,0 +1,675 @@
+==Anatomy==
+{| class="wikitable sortable" border="1" cellpadding="5" cellspacing="0"
+|-
+! style="width: 20%;" scope="col" | Anatomy Name
+! style="width: 20%;" scope="col" | Label
+! style="width: 60%;" scope="col" class="unsortable" | Models
+|-
+|white_matter_of_left_cerebral_hemisphere|| 2 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//white_matter_of_left_cerebral_hemisphere.png Screenshot]||
+|-
+|left_lateral_ventricle|| 4 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_lateral_ventricle.png Screenshot]||
+|-
+|temporal_horn_of_left_lateral_ventricle|| 5 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//temporal_horn_of_left_lateral_ventricle.png Screenshot]||
+|-
+|white_matter_of_left_hemisphere_of_cerebellum|| 7 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//white_matter_of_left_hemisphere_of_cerebellum.png Screenshot]||
+|-
+|left_cerebellar_cortex|| 8 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_cerebellar_cortex.png Screenshot]||
+|-
+|left_caudate_nucleus|| 11 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_caudate_nucleus.png Screenshot]||
+|-
+|left_putamen|| 12 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_putamen.png Screenshot]||
+|-
+|left_globus_pallidus_pars_externa|| 13 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_globus_pallidus_pars_externa.png Screenshot]||
+|-
+|fourth_ventricle|| 15 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//fourth_ventricle.png Screenshot]||
+|-
+|left_hippocampus|| 17 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_hippocampus.png Screenshot]||
+|-
+|left_amygdala|| 18 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_amygdala.png Screenshot]||
+|-
+|aqueduct|| 19 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//aqueduct.png Screenshot]||
+|-
+|third_ventricle|| 24 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//third_ventricle.png Screenshot]||
+|-
+|left_globus_pallidus_pars_interna|| 25 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_globus_pallidus_pars_interna.png Screenshot]||
+|-
+|left_nucleus_accumbens|| 26 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_nucleus_accumbens.png Screenshot]||
+|-
+|left_middle_cerebellar_peduncle|| 27 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_middle_cerebellar_peduncle.png Screenshot]||
+|-
+|left_hypothalamus|| 28 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_hypothalamus.png Screenshot]||
+|-
+|choroid_plexus_of_left_cerebral_hemisphere|| 31 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//choroid_plexus_of_left_cerebral_hemisphere.png Screenshot]||
+|-
+|left_superior_cerebellar_peduncle|| 34 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_superior_cerebellar_peduncle.png Screenshot]||
+|-
+|pons|| 35 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//pons.png Screenshot]||
+|-
+|part_of_midbrain|| 40 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//part_of_midbrain.png Screenshot]||
+|-
+|white_matter_of_right_cerebral_hemisphere|| 41 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//white_matter_of_right_cerebral_hemisphere.png Screenshot]||
+|-
+|right_lateral_ventricle|| 43 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_lateral_ventricle.png Screenshot]||
+|-
+|temporal_horn_of_right_lateral_ventricle|| 44 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//temporal_horn_of_right_lateral_ventricle.png Screenshot]||
+|-
+|white_matter_of_right_hemisphere_of_cerebellum|| 46 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//white_matter_of_right_hemisphere_of_cerebellum.png Screenshot]||
+|-
+|right_cerebellar_cortex|| 47 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_cerebellar_cortex.png Screenshot]||
+|-
+|right_caudate_nucleus|| 50 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_caudate_nucleus.png Screenshot]||
+|-
+|right_putamen|| 51 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_putamen.png Screenshot]||
+|-
+|right_globus_pallidus_pars_externa|| 52 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_globus_pallidus_pars_externa.png Screenshot]||
+|-
+|right_hippocampus|| 53 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_hippocampus.png Screenshot]||
+|-
+|right_amygdala|| 54 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_amygdala.png Screenshot]||
+|-
+|right_nucleus_accumbens|| 58 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_nucleus_accumbens.png Screenshot]||
+|-
+|right_hypothalamus|| 60 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_hypothalamus.png Screenshot]||
+|-
+|medulla_oblongata|| 61 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//medulla_oblongata.png Screenshot]||
+|-
+|choroid_plexus_of_right_cerebral_hemisphere|| 63 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//choroid_plexus_of_right_cerebral_hemisphere.png Screenshot]||
+|-
+|left_substantia_nigra|| 66 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_substantia_nigra.png Screenshot]||
+|-
+|right_substantia_nigra|| 71 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_substantia_nigra.png Screenshot]||
+|-
+|pineal_body|| 72 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//pineal_body.png Screenshot]||
+|-
+|left_optic_nerve|| 77 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_optic_nerve.png Screenshot]||
+|-
+|left_optic_tract|| 78 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_optic_tract.png Screenshot]||
+|-
+|left_red_nucleus|| 79 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_red_nucleus.png Screenshot]||
+|-
+|right_globus_pallidus_pars_interna|| 83 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_globus_pallidus_pars_interna.png Screenshot]||
+|-
+|right_red_nucleus|| 84 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_red_nucleus.png Screenshot]||
+|-
+|optic_chiasm|| 85 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//optic_chiasm.png Screenshot]||
+|-
+|pellucid_septum|| 96 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//pellucid_septum.png Screenshot]||
+|-
+|left_mammillothalamic_tract|| 100 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_mammillothalamic_tract.png Screenshot]||
+|-
+|anterior_commissure|| 142 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//anterior_commissure.png Screenshot]||
+|-
+|right_mammillothalamic_tract|| 200 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_mammillothalamic_tract.png Screenshot]||
+|-
+|right_optic_nerve|| 215 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_optic_nerve.png Screenshot]||
+|-
+|right_optic_tract|| 216 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_optic_tract.png Screenshot]||
+|-
+|left_I_II_v|| 300 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_I_II_v.png Screenshot]||
+|-
+|left_III_v|| 301 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_III_v.png Screenshot]||
+|-
+|left_IV_v|| 302 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_IV_v.png Screenshot]||
+|-
+|left_V_v|| 303 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_V_v.png Screenshot]||
+|-
+|left_VI_v|| 304 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VI_v.png Screenshot]||
+|-
+|left_VIIAf_v|| 305 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VIIAf_v.png Screenshot]||
+|-
+|left_VIIAt_v|| 306 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VIIAt_v.png Screenshot]||
+|-
+|left_VIIB_v|| 307 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VIIB_v.png Screenshot]||
+|-
+|left_VIIIA_v|| 308 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VIIIA_v.png Screenshot]||
+|-
+|left_VIIIB_v|| 309 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VIIIB_v.png Screenshot]||
+|-
+|left_IX_v|| 310 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_IX_v.png Screenshot]||
+|-
+|left_X_v|| 311 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_X_v.png Screenshot]||
+|-
+|left_III_m|| 312 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_III_m.png Screenshot]||
+|-
+|left_IV_m|| 313 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_IV_m.png Screenshot]||
+|-
+|left_V_m|| 314 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_V_m.png Screenshot]||
+|-
+|left_VI_m|| 315 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VI_m.png Screenshot]||
+|-
+|left_VIIA_crusI_m|| 316 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VIIA_crusI_m.png Screenshot]||
+|-
+|left_VIIA_crusII_m|| 317 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VIIA_crusII_m.png Screenshot]||
+|-
+|left_VIIB_m|| 318 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VIIB_m.png Screenshot]||
+|-
+|left_VIIIA_m|| 319 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VIIIA_m.png Screenshot]||
+|-
+|left_VIIIB_m|| 320 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VIIIB_m.png Screenshot]||
+|-
+|left_IX_m|| 321 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_IX_m.png Screenshot]||
+|-
+|left_X_m|| 322 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_X_m.png Screenshot]||
+|-
+|left_V_l|| 323 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_V_l.png Screenshot]||
+|-
+|left_VI_l|| 324 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VI_l.png Screenshot]||
+|-
+|left_VIIA_crusI_l1|| 327 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VIIA_crusI_l1.png Screenshot]||
+|-
+|left_VIIA_crusII_l1|| 328 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VIIA_crusII_l1.png Screenshot]||
+|-
+|left_VIIB_l|| 329 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VIIB_l.png Screenshot]||
+|-
+|left_VIIIA_l|| 330 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VIIIA_l.png Screenshot]||
+|-
+|left_VIIIB_l|| 331 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VIIIB_l.png Screenshot]||
+|-
+|left_VIIA_crusI_l2|| 332 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VIIA_crusI_l2.png Screenshot]||
+|-
+|left_VIIA_crusII_l2|| 333 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_VIIA_crusII_l2.png Screenshot]||
+|-
+|right_I_II_v|| 334 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_I_II_v.png Screenshot]||
+|-
+|right_III_v|| 335 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_III_v.png Screenshot]||
+|-
+|right_IV_v|| 336 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_IV_v.png Screenshot]||
+|-
+|right_V_v|| 337 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_V_v.png Screenshot]||
+|-
+|right_VI_v|| 338 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VI_v.png Screenshot]||
+|-
+|right_VIIAf_v|| 339 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VIIAf_v.png Screenshot]||
+|-
+|right_VIIAt_v|| 340 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VIIAt_v.png Screenshot]||
+|-
+|right_VIIB_v|| 341 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VIIB_v.png Screenshot]||
+|-
+|right_VIIIA_v|| 342 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VIIIA_v.png Screenshot]||
+|-
+|right_VIIIB_v|| 343 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VIIIB_v.png Screenshot]||
+|-
+|right_IX_v|| 344 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_IX_v.png Screenshot]||
+|-
+|right_X_v|| 345 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_X_v.png Screenshot]||
+|-
+|right_III_m|| 346 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_III_m.png Screenshot]||
+|-
+|right_IV_m|| 347 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_IV_m.png Screenshot]||
+|-
+|right_V_m|| 348 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_V_m.png Screenshot]||
+|-
+|right_VI_m|| 349 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VI_m.png Screenshot]||
+|-
+|right_VIIA_crusI_m|| 350 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VIIA_crusI_m.png Screenshot]||
+|-
+|right_VIIA_crusII_m|| 351 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VIIA_crusII_m.png Screenshot]||
+|-
+|right_VIIB_m|| 352 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VIIB_m.png Screenshot]||
+|-
+|right_VIIIA_m|| 353 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VIIIA_m.png Screenshot]||
+|-
+|right_VIIIB_m|| 354 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VIIIB_m.png Screenshot]||
+|-
+|right_IX_m|| 355 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_IX_m.png Screenshot]||
+|-
+|right_X_m|| 356 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_X_m.png Screenshot]||
+|-
+|right_V_l|| 357 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_V_l.png Screenshot]||
+|-
+|right_VI_l|| 358 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VI_l.png Screenshot]||
+|-
+|right_VIIA_crusI_l1|| 361 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VIIA_crusI_l1.png Screenshot]||
+|-
+|right_VIIA_crusII_l1|| 362 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VIIA_crusII_l1.png Screenshot]||
+|-
+|right_VIIB_l|| 363 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VIIB_l.png Screenshot]||
+|-
+|right_VIIIA_l|| 364 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VIIIA_l.png Screenshot]||
+|-
+|right_VIIIB_l|| 365 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VIIIB_l.png Screenshot]||
+|-
+|right_VIIA_crusI_l2|| 366 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VIIA_crusI_l2.png Screenshot]||
+|-
+|right_VIIA_crusII_l2|| 367 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_VIIA_crusII_l2.png Screenshot]||
+|-
+|left_Dentate_nucleus|| 371 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_Dentate_nucleus.png Screenshot]||
+|-
+|left_FaGE_nuclei|| 373 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_FaGE_nuclei.png Screenshot]||
+|-
+|right_Dentate_nucleus|| 375 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_Dentate_nucleus.png Screenshot]||
+|-
+|right_FaGE_nuclei|| 377 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_FaGE_nuclei.png Screenshot]||
+|-
+|left_anterior_superior_hypothalamus|| 380 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_anterior_superior_hypothalamus.png Screenshot]||
+|-
+|left_anterior_inferior_hypothalamus|| 381 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_anterior_inferior_hypothalamus.png Screenshot]||
+|-
+|left_superior_tuberal_hypothalamus|| 382 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_superior_tuberal_hypothalamus.png Screenshot]||
+|-
+|left_inferior_tuberal_hypothalamus|| 383 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_inferior_tuberal_hypothalamus.png Screenshot]||
+|-
+|left_posterior_superior_hypothalamus|| 384 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_posterior_superior_hypothalamus.png Screenshot]||
+|-
+|right_anterior_superior_hypothalamus|| 385 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_anterior_superior_hypothalamus.png Screenshot]||
+|-
+|right_anterior_inferior_hypothalamus|| 386 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_anterior_inferior_hypothalamus.png Screenshot]||
+|-
+|right_superior_tuberal_hypothalamus|| 387 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_superior_tuberal_hypothalamus.png Screenshot]||
+|-
+|right_inferior_tuberal_hypothalamus|| 388 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_inferior_tuberal_hypothalamus.png Screenshot]||
+|-
+|right_posterior_superior_hypothalamus|| 389 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_posterior_superior_hypothalamus.png Screenshot]||
+|-
+|right_subthalamic_nucleus|| 390 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_subthalamic_nucleus.png Screenshot]||
+|-
+|left_subthalamic_nucleus|| 391 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_subthalamic_nucleus.png Screenshot]||
+|-
+|right_internal_medullary_lamina|| 500 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_internal_medullary_lamina.png Screenshot]||
+|-
+|left_internal_medullary_lamina|| 501 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_internal_medullary_lamina.png Screenshot]||
+|-
+|right_medial_geniculate_body|| 502 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_medial_geniculate_body.png Screenshot]||
+|-
+|left_medial_geniculate_body|| 503 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_medial_geniculate_body.png Screenshot]||
+|-
+|right_lateral_geniculate_body|| 504 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_lateral_geniculate_body.png Screenshot]||
+|-
+|left_lateral_geniculate_body|| 505 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_lateral_geniculate_body.png Screenshot]||
+|-
+|right_pulvinar|| 506 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_pulvinar.png Screenshot]||
+|-
+|left_pulvinar|| 507 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_pulvinar.png Screenshot]||
+|-
+|right_anterior_thalamic_nucleus|| 508 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_anterior_thalamic_nucleus.png Screenshot]||
+|-
+|left_anterior_thalamic_nucleus|| 509 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_anterior_thalamic_nucleus.png Screenshot]||
+|-
+|right_dorsomedial_thalamic_nucleus|| 510 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_dorsomedial_thalamic_nucleus.png Screenshot]||
+|-
+|left_dorsomedial_thalamic_nucleus|| 511 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_dorsomedial_thalamic_nucleus.png Screenshot]||
+|-
+|right_centromedian_thalamic_nucleus|| 512 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_centromedian_thalamic_nucleus.png Screenshot]||
+|-
+|left_centromedian_thalamic_nucleus|| 513 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_centromedian_thalamic_nucleus.png Screenshot]||
+|-
+|right_ventral_anterior_thalamic_nucleus|| 514 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_ventral_anterior_thalamic_nucleus.png Screenshot]||
+|-
+|left_ventral_anterior_thalamic_nucleus|| 515 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_ventral_anterior_thalamic_nucleus.png Screenshot]||
+|-
+|right_ventral_lateral_thalamic_nucleus|| 516 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_ventral_lateral_thalamic_nucleus.png Screenshot]||
+|-
+|left_ventral_lateral_thalamic_nucleus|| 517 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_ventral_lateral_thalamic_nucleus.png Screenshot]||
+|-
+|right_lateral_posterior_thalamic_nucleus|| 518 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_lateral_posterior_thalamic_nucleus.png Screenshot]||
+|-
+|left_lateral_posterior_thalamic_nucleus|| 519 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_lateral_posterior_thalamic_nucleus.png Screenshot]||
+|-
+|right_lateral_dorsal_thalamic_nucleus|| 520 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_lateral_dorsal_thalamic_nucleus.png Screenshot]||
+|-
+|left_lateral_dorsal_thalamic_nucleus|| 521 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_lateral_dorsal_thalamic_nucleus.png Screenshot]||
+|-
+|right_ventral_posteromedial_thalamic_nucleus|| 522 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_ventral_posteromedial_thalamic_nucleus.png Screenshot]||
+|-
+|left_ventral_posteromedial_thalamic_nucleus|| 523 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_ventral_posteromedial_thalamic_nucleus.png Screenshot]||
+|-
+|right_ventral_posterolateral_thalamic_nucleus|| 524 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_ventral_posterolateral_thalamic_nucleus.png Screenshot]||
+|-
+|left_ventral_posterolateral_thalamic_nucleus|| 525 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_ventral_posterolateral_thalamic_nucleus.png Screenshot]||
+|-
+|left_insula|| 1000 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_insula.png Screenshot]||
+|-
+|left_superior_temporal_gyrus_(banks_of_left_superior_temporal_sulcus)|| 1001 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_superior_temporal_gyrus_(banks_of_left_superior_temporal_sulcus).png Screenshot]||
+|-
+|caudal_part_of_left_anterior_cingulate_gyrus|| 1002 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//caudal_part_of_left_anterior_cingulate_gyrus.png Screenshot]||
+|-
+|posterior_part_of_left_middle_frontal_gyrus|| 1003 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//posterior_part_of_left_middle_frontal_gyrus.png Screenshot]||
+|-
+|left_cuneus|| 1005 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_cuneus.png Screenshot]||
+|-
+|left_ambiens_gyrus|| 1006 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_ambiens_gyrus.png Screenshot]||
+|-
+|left_fusiform_gyrus|| 1007 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_fusiform_gyrus.png Screenshot]||
+|-
+|left_inferior_parietal_lobule|| 1008 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_inferior_parietal_lobule.png Screenshot]||
+|-
+|left_inferior_temporal_gyrus|| 1009 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_inferior_temporal_gyrus.png Screenshot]||
+|-
+|isthmus_of_left_cingulate_gyrus|| 1010 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//isthmus_of_left_cingulate_gyrus.png Screenshot]||
+|-
+|left_lateral_occipital_gyrus|| 1011 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_lateral_occipital_gyrus.png Screenshot]||
+|-
+|left_lateral_orbital_gyrus|| 1012 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_lateral_orbital_gyrus.png Screenshot]||
+|-
+|left_lingual_gyrus|| 1013 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_lingual_gyrus.png Screenshot]||
+|-
+|left_straight_gyrus|| 1014 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_straight_gyrus.png Screenshot]||
+|-
+|left_middle_temporal_gyrus|| 1015 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_middle_temporal_gyrus.png Screenshot]||
+|-
+|left_parahippocampal_gyrus|| 1016 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_parahippocampal_gyrus.png Screenshot]||
+|-
+|left_paracentral_lobule|| 1017 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_paracentral_lobule.png Screenshot]||
+|-
+|opercular_part_of_left_inferior_frontal_gyrus|| 1018 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//opercular_part_of_left_inferior_frontal_gyrus.png Screenshot]||
+|-
+|orbital_part_of_left_inferior_frontal_gyrus|| 1019 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//orbital_part_of_left_inferior_frontal_gyrus.png Screenshot]||
+|-
+|triangular_part_of_left_inferior_frontal_gyrus|| 1020 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//triangular_part_of_left_inferior_frontal_gyrus.png Screenshot]||
+|-
+|left_visual_cortex|| 1021 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_visual_cortex.png Screenshot]||
+|-
+|left_postcentral_gyrus|| 1022 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_postcentral_gyrus.png Screenshot]||
+|-
+|left_posterior_cingulate_gyrus|| 1023 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_posterior_cingulate_gyrus.png Screenshot]||
+|-
+|left_precentral_gyrus|| 1024 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_precentral_gyrus.png Screenshot]||
+|-
+|left_precuneus|| 1025 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_precuneus.png Screenshot]||
+|-
+|rostral_part_of_left_anterior_cingulate_gyrus|| 1026 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//rostral_part_of_left_anterior_cingulate_gyrus.png Screenshot]||
+|-
+|anterior_part_of_left_middle_frontal_gyrus|| 1027 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//anterior_part_of_left_middle_frontal_gyrus.png Screenshot]||
+|-
+|left_superior_frontal_gyrus|| 1028 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_superior_frontal_gyrus.png Screenshot]||
+|-
+|left_superior_parietal_lobule|| 1029 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_superior_parietal_lobule.png Screenshot]||
+|-
+|left_superior_temporal_gyrus|| 1030 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_superior_temporal_gyrus.png Screenshot]||
+|-
+|left_supramarginal_gyrus|| 1031 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_supramarginal_gyrus.png Screenshot]||
+|-
+|left_frontal_pole|| 1032 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_frontal_pole.png Screenshot]||
+|-
+|left_temporal_pole|| 1033 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_temporal_pole.png Screenshot]||
+|-
+|left_transverse_temporal_gyrus|| 1034 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_transverse_temporal_gyrus.png Screenshot]||
+|-
+|left_limen_insulae|| 1035 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_limen_insulae.png Screenshot]||
+|-
+|right_insula|| 2000 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_insula.png Screenshot]||
+|-
+|right_superior_temporal_gyrus_(banks_of_right_superior_temporal_sulcus)|| 2001 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_superior_temporal_gyrus_(banks_of_right_superior_temporal_sulcus).png Screenshot]||
+|-
+|caudal_part_of_right_anterior_cingulate_gyrus|| 2002 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//caudal_part_of_right_anterior_cingulate_gyrus.png Screenshot]||
+|-
+|posterior_part_of_right_middle_frontal_gyrus|| 2003 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//posterior_part_of_right_middle_frontal_gyrus.png Screenshot]||
+|-
+|right_cuneus|| 2005 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_cuneus.png Screenshot]||
+|-
+|right_ambiens_gyrus|| 2006 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_ambiens_gyrus.png Screenshot]||
+|-
+|right_fusiform_gyrus|| 2007 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_fusiform_gyrus.png Screenshot]||
+|-
+|right_inferior_parietal_lobule|| 2008 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_inferior_parietal_lobule.png Screenshot]||
+|-
+|right_inferior_temporal_gyrus|| 2009 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_inferior_temporal_gyrus.png Screenshot]||
+|-
+|isthmus_of_right_cingulate_gyrus|| 2010 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//isthmus_of_right_cingulate_gyrus.png Screenshot]||
+|-
+|right_lateral_occipital_gyrus|| 2011 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_lateral_occipital_gyrus.png Screenshot]||
+|-
+|right_lateral_orbital_gyrus|| 2012 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_lateral_orbital_gyrus.png Screenshot]||
+|-
+|right_lingual_gyrus|| 2013 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_lingual_gyrus.png Screenshot]||
+|-
+|right_straight_gyrus|| 2014 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_straight_gyrus.png Screenshot]||
+|-
+|right_middle_temporal_gyrus|| 2015 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_middle_temporal_gyrus.png Screenshot]||
+|-
+|right_parahippocampal_gyrus|| 2016 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_parahippocampal_gyrus.png Screenshot]||
+|-
+|right_paracentral_lobule|| 2017 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_paracentral_lobule.png Screenshot]||
+|-
+|opercular_part_of_right_inferior_frontal_gyrus|| 2018 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//opercular_part_of_right_inferior_frontal_gyrus.png Screenshot]||
+|-
+|orbital_part_of_right_inferior_frontal_gyrus|| 2019 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//orbital_part_of_right_inferior_frontal_gyrus.png Screenshot]||
+|-
+|triangular_part_of_right_inferior_frontal_gyrus|| 2020 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//triangular_part_of_right_inferior_frontal_gyrus.png Screenshot]||
+|-
+|right_visual_cortex|| 2021 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_visual_cortex.png Screenshot]||
+|-
+|right_postcentral_gyrus|| 2022 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_postcentral_gyrus.png Screenshot]||
+|-
+|right_posterior_cingulate_gyrus|| 2023 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_posterior_cingulate_gyrus.png Screenshot]||
+|-
+|right_precentral_gyrus|| 2024 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_precentral_gyrus.png Screenshot]||
+|-
+|right_precuneus|| 2025 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_precuneus.png Screenshot]||
+|-
+|rostral_part_of_right_anterior_cingulate_gyrus|| 2026 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//rostral_part_of_right_anterior_cingulate_gyrus.png Screenshot]||
+|-
+|anterior_part_of_right_middle_frontal_gyrus|| 2027 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//anterior_part_of_right_middle_frontal_gyrus.png Screenshot]||
+|-
+|right_superior_frontal_gyrus|| 2028 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_superior_frontal_gyrus.png Screenshot]||
+|-
+|right_superior_parietal_lobule|| 2029 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_superior_parietal_lobule.png Screenshot]||
+|-
+|right_superior_temporal_gyrus|| 2030 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_superior_temporal_gyrus.png Screenshot]||
+|-
+|right_supramarginal_gyrus|| 2031 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_supramarginal_gyrus.png Screenshot]||
+|-
+|right_frontal_pole|| 2032 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_frontal_pole.png Screenshot]||
+|-
+|right_temporal_pole|| 2033 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_temporal_pole.png Screenshot]||
+|-
+|right_transverse_temporal_gyrus|| 2034 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_transverse_temporal_gyrus.png Screenshot]||
+|-
+|right_limen_insulae|| 2035 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_limen_insulae.png Screenshot]||
+|-
+|right_angular_and_supramarginal_gyri_(obsolete_label)|| 2108 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_angular_and_supramarginal_gyri_(obsolete_label).png Screenshot]||
+|-
+|right_claustrum|| 3000 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_claustrum.png Screenshot]||
+|-
+|left_claustrum|| 3001 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_claustrum.png Screenshot]||
+|-
+|right_mammillary_body|| 3002 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_mammillary_body.png Screenshot]||
+|-
+|left_mammillary_body|| 3003 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_mammillary_body.png Screenshot]||
+|-
+|corpus_callosum|| 3004 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//corpus_callosum.png Screenshot]||
+|-
+|right_fornix_of_forebrain|| 3005 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_fornix_of_forebrain.png Screenshot]||
+|-
+|left_fornix_of_forebrain|| 3007 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_fornix_of_forebrain.png Screenshot]||
+|-
+|infundibulum_of_neurohypophysis|| 3008 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//infundibulum_of_neurohypophysis.png Screenshot]||
+|-
+|adenohypophysis|| 3011 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//adenohypophysis.png Screenshot]||
+|-
+|neurohypophysis|| 3012 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//neurohypophysis.png Screenshot]||
+|-
+|left_temporalis|| 4001 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_temporalis.png Screenshot]||
+|-
+|right_temporalis|| 4002 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_temporalis.png Screenshot]||
+|-
+|left_masseter|| 4003 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_masseter.png Screenshot]||
+|-
+|right_masseter|| 4004 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_masseter.png Screenshot]||
+|-
+|left_lateral_pterygoid|| 4005 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_lateral_pterygoid.png Screenshot]||
+|-
+|right_lateral_pterygoid|| 4006 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_lateral_pterygoid.png Screenshot]||
+|-
+|left_medial_pterygoid|| 4007 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_medial_pterygoid.png Screenshot]||
+|-
+|right_medial_pterygoid|| 4008 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_medial_pterygoid.png Screenshot]||
+|-
+|left_medial_rectus|| 4011 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_medial_rectus.png Screenshot]||
+|-
+|right_medial_rectus|| 4012 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_medial_rectus.png Screenshot]||
+|-
+|left_superior_rectus|| 4013 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_superior_rectus.png Screenshot]||
+|-
+|right_superior_rectus|| 4014 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_superior_rectus.png Screenshot]||
+|-
+|left_superior_oblique|| 4015 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_superior_oblique.png Screenshot]||
+|-
+|right_superior_oblique|| 4016 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_superior_oblique.png Screenshot]||
+|-
+|left_inferior_rectus|| 4017 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_inferior_rectus.png Screenshot]||
+|-
+|right_inferior_rectus|| 4018 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_inferior_rectus.png Screenshot]||
+|-
+|left_lateral_rectus|| 4019 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_lateral_rectus.png Screenshot]||
+|-
+|right_lateral_rectus|| 4020 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_lateral_rectus.png Screenshot]||
+|-
+|left_levator_palpebrae_superioris|| 4021 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_levator_palpebrae_superioris.png Screenshot]||
+|-
+|right_levator_palpebrae_superioris|| 4022 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_levator_palpebrae_superioris.png Screenshot]||
+|-
+|left_eyeball|| 4027 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_eyeball.png Screenshot]||
+|-
+|right_eyeball|| 4028 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_eyeball.png Screenshot]||
+|-
+|uvula|| 4030 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//uvula.png Screenshot]||
+|-
+|left_tensor_veli_palatini|| 4031 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_tensor_veli_palatini.png Screenshot]||
+|-
+|right_tensor_veli_palatini|| 4032 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_tensor_veli_palatini.png Screenshot]||
+|-
+|left_palatoglossus|| 4033 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_palatoglossus.png Screenshot]||
+|-
+|right_palatoglossus|| 4034 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_palatoglossus.png Screenshot]||
+|-
+|left_levator_veli_palatini|| 4035 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_levator_veli_palatini.png Screenshot]||
+|-
+|right_levator_veli_palatini|| 4036 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_levator_veli_palatini.png Screenshot]||
+|-
+|left_palatopharyngeus|| 4037 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_palatopharyngeus.png Screenshot]||
+|-
+|right_palatopharyngeus|| 4038 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_palatopharyngeus.png Screenshot]||
+|-
+|left_zygomaticus_major|| 4041 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_zygomaticus_major.png Screenshot]||
+|-
+|right_zygomaticus_major|| 4042 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_zygomaticus_major.png Screenshot]||
+|-
+|left_nasalis|| 4043 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_nasalis.png Screenshot]||
+|-
+|right_nasalis|| 4044 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_nasalis.png Screenshot]||
+|-
+|left_levator_labii_superioris|| 4045 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_levator_labii_superioris.png Screenshot]||
+|-
+|right_levator_labii_superioris|| 4046 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_levator_labii_superioris.png Screenshot]||
+|-
+|left_buccinator|| 4047 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_buccinator.png Screenshot]||
+|-
+|right_buccinator|| 4048 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_buccinator.png Screenshot]||
+|-
+|tongue|| 4050 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//tongue.png Screenshot]||
+|-
+|left_hyoglossus|| 4051 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_hyoglossus.png Screenshot]||
+|-
+|right_hyoglossus|| 4052 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_hyoglossus.png Screenshot]||
+|-
+|middle_constrictor|| 4060 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//middle_constrictor.png Screenshot]||
+|-
+|left_stylopharyngeus|| 4061 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_stylopharyngeus.png Screenshot]||
+|-
+|right_stylopharyngeus|| 4062 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_stylopharyngeus.png Screenshot]||
+|-
+|left_rectus_capitis_posterior_minor|| 4071 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_rectus_capitis_posterior_minor.png Screenshot]||
+|-
+|right_rectus_capitis_posterior_minor|| 4072 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_rectus_capitis_posterior_minor.png Screenshot]||
+|-
+|left_longissimus_capitis|| 4073 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_longissimus_capitis.png Screenshot]||
+|-
+|right_longissimus_capitis|| 4074 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_longissimus_capitis.png Screenshot]||
+|-
+|left_semispinalis_capitis|| 4075 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_semispinalis_capitis.png Screenshot]||
+|-
+|right_semispinalis_capitis|| 4076 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_semispinalis_capitis.png Screenshot]||
+|-
+|left_longus_colli|| 4077 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_longus_colli.png Screenshot]||
+|-
+|right_longus_colli|| 4078 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_longus_colli.png Screenshot]||
+|-
+|left_superior_oblique_capitis|| 4079 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_superior_oblique_capitis.png Screenshot]||
+|-
+|right_superior_oblique_capitis|| 4080 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_superior_oblique_capitis.png Screenshot]||
+|-
+|left_stylohyoid|| 4081 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_stylohyoid.png Screenshot]||
+|-
+|right_stylohyoid|| 4082 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_stylohyoid.png Screenshot]||
+|-
+|left_anterior_rectus_capitis|| 4083 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_anterior_rectus_capitis.png Screenshot]||
+|-
+|right_anterior_rectus_capitis|| 4084 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_anterior_rectus_capitis.png Screenshot]||
+|-
+|left_trapezius|| 4085 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_trapezius.png Screenshot]||
+|-
+|right_trapezius|| 4086 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_trapezius.png Screenshot]||
+|-
+|left_longus_capitis|| 4087 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_longus_capitis.png Screenshot]||
+|-
+|right_longus_capitis|| 4088 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_longus_capitis.png Screenshot]||
+|-
+|left_sternocleidomastoid|| 4089 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_sternocleidomastoid.png Screenshot]||
+|-
+|right_sternocleidomastoid|| 4090 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_sternocleidomastoid.png Screenshot]||
+|-
+|left_middle_scalenus|| 4091 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_middle_scalenus.png Screenshot]||
+|-
+|right_middle_scalenus|| 4092 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_middle_scalenus.png Screenshot]||
+|-
+|left_digastric|| 4093 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_digastric.png Screenshot]||
+|-
+|right_digastric|| 4094 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_digastric.png Screenshot]||
+|-
+|left_splenius_capitis|| 4095 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_splenius_capitis.png Screenshot]||
+|-
+|right_splenius_capitis|| 4096 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_splenius_capitis.png Screenshot]||
+|-
+|left_inferior_oblique_capitis|| 4097 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_inferior_oblique_capitis.png Screenshot]||
+|-
+|right_inferior_oblique_capitis|| 4098 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_inferior_oblique_capitis.png Screenshot]||
+|-
+|left_rectus_capitis_posterior_major|| 4099 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_rectus_capitis_posterior_major.png Screenshot]||
+|-
+|right_rectus_capitis_posterior_major|| 4100 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_rectus_capitis_posterior_major.png Screenshot]||
+|-
+|left_calcarine_sulcus|| 5001 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_calcarine_sulcus.png Screenshot]||
+|-
+|right_calcarine_sulcus|| 5002 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_calcarine_sulcus.png Screenshot]||
+|-
+|left_central_sulcus|| 5003 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_central_sulcus.png Screenshot]||
+|-
+|right_central_sulcus|| 5004 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_central_sulcus.png Screenshot]||
+|-
+|left_cingulate_sulcus|| 5005 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_cingulate_sulcus.png Screenshot]||
+|-
+|right_cingulate_sulcus|| 5006 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_cingulate_sulcus.png Screenshot]||
+|-
+|left_collateral_sulcus|| 5007 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_collateral_sulcus.png Screenshot]||
+|-
+|right_collateral_sulcus|| 5008 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_collateral_sulcus.png Screenshot]||
+|-
+|left_inferior_frontal_sulcus|| 5009 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_inferior_frontal_sulcus.png Screenshot]||
+|-
+|right_inferior_frontal_sulcus|| 5010 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_inferior_frontal_sulcus.png Screenshot]||
+|-
+|left_intraparietal_sulcus|| 5011 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_intraparietal_sulcus.png Screenshot]||
+|-
+|right_intraparietal_sulcus|| 5012 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_intraparietal_sulcus.png Screenshot]||
+|-
+|left_parieto-occipital_sulcus|| 5013 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_parieto-occipital_sulcus.png Screenshot]||
+|-
+|right_parieto-occipital_sulcus|| 5014 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_parieto-occipital_sulcus.png Screenshot]||
+|-
+|left_postcentral_sulcus|| 5015 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_postcentral_sulcus.png Screenshot]||
+|-
+|right_postcentral_sulcus|| 5016 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_postcentral_sulcus.png Screenshot]||
+|-
+|left_precentral_sulcus|| 5017 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_precentral_sulcus.png Screenshot]||
+|-
+|right_precentral_sulcus|| 5018 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_precentral_sulcus.png Screenshot]||
+|-
+|left_superior_frontal_sulcus|| 5019 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_superior_frontal_sulcus.png Screenshot]||
+|-
+|right_superior_frontal_sulcus|| 5020 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_superior_frontal_sulcus.png Screenshot]||
+|-
+|left_superior_temporal_sulcus|| 5021 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//left_superior_temporal_sulcus.png Screenshot]||
+|-
+|right_superior_temporal_sulcus|| 5022 || [https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot//right_superior_temporal_sulcus.png Screenshot]||
+|}
