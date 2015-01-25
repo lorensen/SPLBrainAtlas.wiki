@@ -1,7 +1,7 @@
 # Atlas Summary
-| Label | Name | Notes
+| Label | Name | STL file
 |-------|------|------|
-|2|[white_matter_of_left_cerebral_hemisphere] (https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot/white_matter_of_left_cerebral_hemisphere.png)|
+|2|[white_matter_of_left_cerebral_hemisphere] (https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot/white_matter_of_left_cerebral_hemisphere.png)|[stl](https://github.com/lorensen/SPLBrainAtlas/blob/master/Models/STL/anterior_commissure-142.stl)
 |4|[left_lateral_ventricle] (https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot/left_lateral_ventricle.png)|
 |5|[temporal_horn_of_left_lateral_ventricle] (https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot/temporal_horn_of_left_lateral_ventricle.png)|
 |7|[white_matter_of_left_hemisphere_of_cerebellum] (https://raw.githubusercontent.com/lorensen/SPLBrainAtlas/master/Models/Screenshot/white_matter_of_left_hemisphere_of_cerebellum.png)|
