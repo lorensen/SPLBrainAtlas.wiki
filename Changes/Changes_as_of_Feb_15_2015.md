@@ -1,4 +1,6 @@
-On Feb 15,2015, comparing the last two revs of SPLBrainAtlasLabels.nrrd, 30 labels have changed.  
+On Feb 15,2015, comparing the last two revs of SPLBrainAtlasLabels.nrrd, **30** labels have changed.  
+The last revision was commited on 2015-01-28 10:43:01 -0500 by *Bill Lorensen*  
+The previous revision was commited on 2015-01-08 14:09:03 -0700 by *Bill Lorensen*  
 * white_matter_of_left_cerebral_hemisphere  
      changed 1 voxel(s) to left_fusiform_gyrus  
 * temporal_horn_of_left_lateral_ventricle  
