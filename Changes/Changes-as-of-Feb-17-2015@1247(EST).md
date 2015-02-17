@@ -1,8 +1,6 @@
 Comparing the last two revs of SPLBrainAtlasLabels.nrrd, __      24__ labels have changed.  
 The last revision was commited on 2015-02-17 12:43:39 -0500 by _Bill Lorensen_  
 The previous revision was commited on 2015-02-17 11:02:13 -0500 by _Bill Lorensen_  
-* [white_matter_of_left_cerebral_hemisphere](https://github.com/lorensen/SPLBrainAtlas/blob/1b00827bd157ea50813e70a7de7879f5f838d08d/Changes/white_matter_of_left_cerebral_hemisphere_diff.png)    
-     added 1 voxel(s) from left_parahippocampal_gyrus  
 * [left_VIIA_crusII_m](https://github.com/lorensen/SPLBrainAtlas/blob/1b00827bd157ea50813e70a7de7879f5f838d08d/Changes/left_VIIA_crusII_m_diff.png)    
      added 1 voxel(s) from background  
 * [left_ventral_anterior_thalamic_nucleus](https://github.com/lorensen/SPLBrainAtlas/blob/1b00827bd157ea50813e70a7de7879f5f838d08d/Changes/left_ventral_anterior_thalamic_nucleus_diff.png)    
